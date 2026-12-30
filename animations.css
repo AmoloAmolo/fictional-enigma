@@ -1,0 +1,16 @@
+/* berimOt motion layer: restrained hover transitions only.
+   No connection simulation, synchronization effects, or colour cycling. */
+
+.button, .nav a, .brand-mark, .feature-icon {
+  transition: color 220ms ease, border-color 220ms ease,
+    background-color 220ms ease, box-shadow 220ms ease,
+    transform 220ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
